@@ -1,0 +1,46 @@
+Package: atlasos-materials
+Source: atlasos-desktop
+Version: 0.6.5+atlasos.21
+Architecture: all
+Maintainer: AtlasOS Project <build@atlasos.invalid>
+Installed-Size: 74
+Recommends: xournalpp, evince, libreoffice-impress, vlc
+Section: x11
+Priority: optional
+Description: AtlasOS classroom materials and distributed lesson tools
+ Includes the shipped course catalog, resource mappings, QML Material Centre
+ and classroom tools. Intended for the AtlasOS 0.6.5 shell interface.
+Filename: pool/main/atlasos-materials/atlasos-materials_0.6.5+atlasos.21_all.deb
+Size: 14340
+SHA256: 8612ac5561020ddca1399fdb761228201b019320f466814e2a185dad6d78b364
+
+Package: atlasos-shell
+Source: atlasos-desktop
+Version: 0.6.5+atlasos.21
+Architecture: all
+Maintainer: AtlasOS Project <build@atlasos.invalid>
+Installed-Size: 1112
+Depends: atlasos-updater (= 0.6.5+atlasos.21), atlasos-materials (>= 0.6.5+atlasos.1), atlasos-materials (<< 0.6.6~), python3, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtwebenginequick, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtquick-pdf, qml6-module-qtwebengine, qml6-module-qt-labs-folderlistmodel, qml6-module-qt-labs-platform, qml6-module-qtmultimedia, xfwm4, xfce4-settings, xfconf, network-manager, network-manager-gnome, mate-polkit, zenity, pkexec, wireplumber, pipewire-pulse, pulseaudio-utils
+Section: x11
+Priority: optional
+Description: AtlasOS classroom shell and desktop integration
+ PySide and QML shell, dock, panel, settings and classroom desktop integration.
+ Uses the existing AtlasOS 0.6.5 system services and login profile.
+Filename: pool/main/atlasos-shell/atlasos-shell_0.6.5+atlasos.21_all.deb
+Size: 608520
+SHA256: 231d2c7b04961e09b904e5de91b9e88196c0c64c2919a40fc96e24da60ebe80e
+
+Package: atlasos-updater
+Source: atlasos-desktop
+Version: 0.6.5+atlasos.21
+Architecture: all
+Maintainer: AtlasOS Project <build@atlasos.invalid>
+Installed-Size: 157
+Depends: apt, python3, python3-apt, gpgv, dpkg, pkexec, polkitd, ubuntu-keyring
+Section: x11
+Priority: optional
+Description: AtlasOS authenticated update preview
+ Previews authenticated Ubuntu and AtlasOS updates without installing packages.
+Filename: pool/main/atlasos-updater/atlasos-updater_0.6.5+atlasos.21_all.deb
+Size: 32712
+SHA256: 209d6a1d62b231e4b321159cb3d43777636fc42cc159399dcec88c57eaa1304a

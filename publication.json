@@ -1,0 +1,15 @@
+{
+  "keyrings": {
+    "testing": {
+      "path": "keys/atlasos-testing.gpg",
+      "sha256": "30e8e08ae02ccc993d156389963e1b51a207a62cceb8cb6760f385529b652777"
+    }
+  },
+  "releases": [
+    {
+      "channel": "testing",
+      "archive": "signed/testing-1",
+      "release_sha256": "98a5a119a7e2a1aa23eb76b1ecd6914d62d2ea394ac7eeed3836d4f62fc77e88"
+    }
+  ]
+}

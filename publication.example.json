@@ -1,0 +1,15 @@
+{
+  "keyrings": {
+    "testing": {
+      "path": "keys/atlasos-testing.gpg",
+      "sha256": "<approved testing public keyring SHA-256>"
+    }
+  },
+  "releases": [
+    {
+      "channel": "testing",
+      "archive": "signed/testing-1",
+      "release_sha256": "<approved Testing Release SHA-256>"
+    }
+  ]
+}
