@@ -10,6 +10,11 @@
       "channel": "testing",
       "archive": "signed/testing-1",
       "release_sha256": "98a5a119a7e2a1aa23eb76b1ecd6914d62d2ea394ac7eeed3836d4f62fc77e88"
+    },
+    {
+      "channel": "testing",
+      "archive": "signed/testing-2",
+      "release_sha256": "3e2dfe82727617de9d06d9e688033c301d2a36834aa0dabd5f640a8641b3a79f"
     }
   ]
 }

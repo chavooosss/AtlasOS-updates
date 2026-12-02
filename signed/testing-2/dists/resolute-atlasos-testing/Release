@@ -1,0 +1,19 @@
+Origin: AtlasOS
+Label: AtlasOS Testing
+Suite: resolute-atlasos-testing
+Codename: resolute-atlasos-testing
+Architectures: amd64
+Components: main
+Description: AtlasOS 0.6.5 testing
+X-AtlasOS-Release-Format: detached-v1
+Version: 0.6.5
+NotAutomatic: yes
+ButAutomaticUpgrades: yes
+Date: Wed, 02 Dec 2026 20:54:30 GMT
+Valid-Until: Wed, 09 Dec 2026 20:54:30 GMT
+X-AtlasOS-Release-Serial: 2
+X-AtlasOS-Package-Profile: applications-v2
+X-AtlasOS-Notes: AtlasOS 0.6.5+atlasos.39 application pilot candidate
+SHA256:
+ 78754c5cacbdf00ab45ded345e84adb913337de051254fb66ef09b2e50bc8a17 2630 main/binary-amd64/Packages
+ 0d0ffd408ae860bc3f6142da076424767748abdca6854f7966d7e86881d8816e 1051 main/binary-amd64/Packages.gz
