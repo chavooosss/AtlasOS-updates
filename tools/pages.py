@@ -61,12 +61,12 @@ def assemble(manifest, output, *, baseline=None):
     if not legacy and (set(config) != {"schema", "keyrings", "releases", "enrollment"}
                        or type(config["schema"]) is not int or config["schema"] != 2):
         raise ValueError("Invalid publication manifest")
-    previous = None
+    deployed_manifest = None
     if baseline is not None:
-        previous, historical_sums = baseline
-        if config["keyrings"] != previous["keyrings"]:
+        deployed_manifest, historical_sums = baseline
+        if config["keyrings"] != deployed_manifest["keyrings"]:
             raise ValueError("Published archive keyrings changed")
-        for old in previous["releases"]:
+        for old in deployed_manifest["releases"]:
             if old not in config["releases"]:
                 raise ValueError("Published release history was removed or changed")
     if not legacy and baseline is None:
@@ -119,7 +119,7 @@ def assemble(manifest, output, *, baseline=None):
             archive_sums = (staged / "SHA256SUMS").read_bytes()
             if has_sums and repository.digest(archive_sums) != entry["archive_manifest_sha256"]:
                 raise ValueError("Archive checksums differ from operator approval")
-            if previous is not None and entry["archive"] in historical_sums:
+            if deployed_manifest is not None and entry["archive"] in historical_sums:
                 if archive_sums != historical_sums[entry["archive"]]:
                     raise ValueError("Published archive files changed")
             if channel == "testing" and serial >= enrollment.FIRST_SERIAL and (legacy or not has_sums):
@@ -148,12 +148,12 @@ def assemble(manifest, output, *, baseline=None):
 
         testing = {item["release_sha256"]: packages for item, packages, _ in releases.values()
                    if item["channel"] == "testing"}
-        previous = {}
+        previous_packages_by_channel = {}
         history = []
         for item, packages, approval in (releases[key] for key in sorted(releases)):
             channel = item["channel"]
-            ensure_forward(previous.get(channel, {}), packages)
-            previous[channel] = packages
+            ensure_forward(previous_packages_by_channel.get(channel, {}), packages)
+            previous_packages_by_channel[channel] = packages
             if channel == "stable":
                 if approval not in testing or testing[approval] != packages:
                     raise ValueError("Stable does not match the explicitly approved Testing package bytes")
@@ -167,7 +167,7 @@ def assemble(manifest, output, *, baseline=None):
                 raise ValueError("Enrollment needs a Testing series 3+ archive")
             serial = max(testing_details)
             release, targets, expires = testing_details[serial]
-            files = enrollment.prepare(root, config["enrollment"], previous.get("enrollment"),
+            files = enrollment.prepare(root, config["enrollment"], deployed_manifest.get("enrollment"),
                                        (serial, release), targets, expires, input_path)
             for name, (payload, signature) in files.items():
                 path = site / "enrollment/v1/testing" / name

@@ -22,6 +22,12 @@
       "archive": "signed/testing-3",
       "release_sha256": "93c2f260237ccbc7f9ca38ea1aec61a6ebd420ddae12b901fc917a41ff73b34b",
       "archive_manifest_sha256": "6d64017fc1d795728f08e2fc317f4f807c2ca37ab4e9349f23139a092174a098"
+    },
+    {
+      "channel": "testing",
+      "archive": "signed/testing-4",
+      "release_sha256": "33a2540b1194073d0dd60b8d23e3d3fee52a970b474504f2b56345bb420865cd",
+      "archive_manifest_sha256": "f408d43854c1b3db3bcefcdcb7e040cd30d095d03b662c5fa4eed7b80e22767f"
     }
   ],
   "enrollment": {
@@ -35,34 +41,34 @@
         "sha256": "ed45889bcf385db6993830d46e0f119d32c2f3fe52fe892d080c41858e4ab32d"
       }
     },
-    "serial": 3,
-    "release_sha256": "93c2f260237ccbc7f9ca38ea1aec61a6ebd420ddae12b901fc917a41ff73b34b",
+    "serial": 4,
+    "release_sha256": "33a2540b1194073d0dd60b8d23e3d3fee52a970b474504f2b56345bb420865cd",
     "installed": {
-      "atlasos-materials": "0.6.5+atlasos.49",
-      "atlasos-shell": "0.6.5+atlasos.49",
-      "atlasos-updater": "0.6.5+atlasos.49"
+      "atlasos-materials": "0.6.5+atlasos.50",
+      "atlasos-shell": "0.6.5+atlasos.50",
+      "atlasos-updater": "0.6.5+atlasos.50"
     },
     "catalog": {
       "path": "signed/enrollment/testing/current.json",
-      "sha256": "5f549d675a31864becc7c2c2a486aacef9094f8289e5a748c802f24d0808c59b",
-      "signature_sha256": "08405feb68c23bb51ae0d1b8358aa035bb82c07f58b2dc3ea320b63f13e308e1",
-      "sequence": 1
+      "sha256": "f94d1c255046938bbb448bd99b1c6c7035e5c18bf8438d416a9e5c2bd0425d72",
+      "signature_sha256": "edb551f7f21cfc7bb1365ade7346f0fbb3e009c52231cf8498f41168e635366f",
+      "sequence": 2
     },
     "policy": {
-      "path": "signed/enrollment/testing/policies/e36ebd1941a1b390b79fc05cf903aee46be0796733d586db3fc444287bee3151.json",
-      "sha256": "e36ebd1941a1b390b79fc05cf903aee46be0796733d586db3fc444287bee3151",
-      "signature_sha256": "60b8c19ebcab1afad3c6340c8803e88934b9d45073862e7280edb6e61c1af7e6",
-      "sequence": 1
+      "path": "signed/enrollment/testing/policies/b3bae30e47dd62e17b69690000719d166d261fd5d76169f4b91c8ed7b2de4747.json",
+      "sha256": "b3bae30e47dd62e17b69690000719d166d261fd5d76169f4b91c8ed7b2de4747",
+      "signature_sha256": "e182ee9aa250a58d1cd5156d80cd5671908d356f343075ef34c5a2030a081f83",
+      "sequence": 2
     },
     "devices": {
       "693a31e30d58720b7537a8aab54ed4af54e6b9d09afdc320d38d3d6483f813d8": {
         "path": "signed/enrollment/testing/devices/693a31e30d58720b7537a8aab54ed4af54e6b9d09afdc320d38d3d6483f813d8.json",
-        "sha256": "2f2f3c50f57a52b8bcf9d47b8b1f8674dc418a2e00b876ae47cd30e4ef4d4f6c",
-        "signature_sha256": "d77210f30b6205c04401fded026ae21d11f591c55bba6e97c85b45dba30258c6",
-        "sequence": 1,
+        "sha256": "d743def7135e7841988818f2bde57da3dc385ce4940c932280a0e9708f21816b",
+        "signature_sha256": "862aee973becad3262b57e611afd431eb59f89597df9e263aab9837de368c7cf",
+        "sequence": 2,
         "status": "active",
         "scope": "lenovo-pilot",
-        "minimum_serial": 3
+        "minimum_serial": 4
       }
     }
   }

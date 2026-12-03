@@ -1,0 +1,46 @@
+Package: atlasos-materials
+Source: atlasos-desktop
+Version: 0.6.5+atlasos.53
+Architecture: all
+Maintainer: AtlasOS Project <build@atlasos.invalid>
+Installed-Size: 76
+Recommends: xournalpp, evince, libreoffice-impress, vlc
+Section: x11
+Priority: optional
+Description: AtlasOS classroom materials and distributed lesson tools
+ Includes the shipped course catalog, resource mappings, QML Material Centre
+ and classroom tools. Intended for the AtlasOS 0.6.5 shell interface.
+Filename: pool/main/atlasos-materials/atlasos-materials_0.6.5+atlasos.53_all.deb
+Size: 16016
+SHA256: 8b662612499e14bf542813848291099d37fde983a2edd1b4c8c6d01108aa0b9f
+
+Package: atlasos-shell
+Source: atlasos-desktop
+Version: 0.6.5+atlasos.53
+Architecture: all
+Maintainer: AtlasOS Project <build@atlasos.invalid>
+Installed-Size: 15042
+Depends: atlasos-updater (= 0.6.5+atlasos.53), atlasos-materials (>= 0.6.5+atlasos.1), atlasos-materials (<< 0.6.6~), python3, libarchive13t64, python3-xlib, python3-pyside6.qtcore, python3-pyside6.qtgui, python3-pyside6.qtqml, python3-pyside6.qtwidgets, gvfs, gvfs-daemons, libglib2.0-bin, python3-pyside6.qtwebenginequick, python3-pyside6.qtquick, python3-gi, gir1.2-glib-2.0, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-effects, qml6-module-qtcore, qml6-module-qtquick-shapes, qml6-module-qtquick-pdf, libpoppler-glib8t64, libcairo2, libzbar0t64, qml6-module-qtwebengine, qml6-module-qt-labs-folderlistmodel, qml6-module-qt-labs-platform, qml6-module-qtmultimedia, qt6-svg-plugins, xfwm4, xfce4-settings, xfconf, network-manager, network-manager-gnome, mate-polkit, zenity, pkexec, wireplumber, pipewire-pulse, pulseaudio-utils, thunar, onboard, gir1.2-gtk-3.0, x11-xkb-utils, qml6-module-qtquick-dialogs
+Section: x11
+Priority: optional
+Description: AtlasOS classroom shell and desktop integration
+ PySide and QML shell, dock, panel, settings and classroom desktop integration.
+ Uses the existing AtlasOS 0.6.5 system services and login profile.
+Filename: pool/main/atlasos-shell/atlasos-shell_0.6.5+atlasos.53_all.deb
+Size: 14433380
+SHA256: 46306db2ab0ed2f2ca1e5ff9ecab3f4d1c6f5cd9c9fd838c518832dcf7700e29
+
+Package: atlasos-updater
+Source: atlasos-desktop
+Version: 0.6.5+atlasos.53
+Architecture: all
+Maintainer: AtlasOS Project <build@atlasos.invalid>
+Installed-Size: 207
+Depends: apt, python3, python3-apt, gpg, gpgv, dpkg, pkexec, polkitd, ubuntu-keyring
+Section: x11
+Priority: optional
+Description: AtlasOS authenticated update preview
+ Previews authenticated Ubuntu and AtlasOS updates without installing packages.
+Filename: pool/main/atlasos-updater/atlasos-updater_0.6.5+atlasos.53_all.deb
+Size: 44592
+SHA256: 6977fbf8fc6cc5c16d1d4c54d04a958c5cf2118d85ca1ad3542f39fe9d0175a6
