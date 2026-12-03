@@ -22,6 +22,7 @@ jobs:
       valid_until: ${{ steps.verify.outputs.valid_until }}
     permissions:
       contents: read
+      deployments: read
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
@@ -30,11 +31,13 @@ jobs:
         id: verify
         env:
           APPROVED_SHA256: ${{ inputs.publication_sha256 }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           [[ "$APPROVED_SHA256" =~ ^[0-9a-f]{64}$ ]]
           printf '%s  publication.json\n' "$APPROVED_SHA256" | sha256sum --check --strict
-          python3 -B -m unittest discover -s tests -v
+          test -n "$GITHUB_TOKEN"
+          env -u GITHUB_TOKEN python3 -B -m unittest discover -s tests -v
           python3 -B tools/pages.py assemble publication.json _site --deployed-baseline
           test -f _site/.nojekyll
           deadline="$(python3 -B tools/pages.py deadline _site)"
