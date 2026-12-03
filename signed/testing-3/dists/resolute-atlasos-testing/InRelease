@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: AtlasOS
+Label: AtlasOS Testing
+Suite: resolute-atlasos-testing
+Codename: resolute-atlasos-testing
+Architectures: amd64
+Components: main
+Description: AtlasOS 0.6.5 testing
+X-AtlasOS-Release-Format: detached-v1
+Version: 0.6.5
+NotAutomatic: yes
+ButAutomaticUpgrades: yes
+Date: Thu, 03 Dec 2026 14:23:46 GMT
+Valid-Until: Thu, 10 Dec 2026 14:23:46 GMT
+X-AtlasOS-Release-Serial: 3
+X-AtlasOS-Package-Profile: applications-v2
+X-AtlasOS-Notes: AtlasOS .50 Lenovo pilot; copy the installation enrollment ID
+SHA256:
+ 7bac921251efa9fdb112c5394dc26cb342ee733c494cd150a1b5b6ace7cb66e9 2635 main/binary-amd64/Packages
+ 8c138f8a366fdc1f345a84aedb8ca3061324fda0835d588732e7f2675611a418 1060 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQS2jtzXNhyHC9ZJejx+vZ6g3HczigUCaxF7cgAKCRB+vZ6g3Hcz
+isngAP9F0huI1rC8Cws9K/jKvXIdk4yS5XJi/Ml237wUrcmpAgEA8wJmNKfeCCQ/
+RW8D0j5bTcXI9B7uk2w8Boz3nq1yFA0=
+=H1oH
+-----END PGP SIGNATURE-----

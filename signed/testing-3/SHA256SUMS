@@ -1,0 +1,8 @@
+599aa1fd0a898aac19bed3877656051574d52c0ce610b069ff54ff45e11d924a  dists/resolute-atlasos-testing/InRelease
+93c2f260237ccbc7f9ca38ea1aec61a6ebd420ddae12b901fc917a41ff73b34b  dists/resolute-atlasos-testing/Release
+f13b1b28dc778de2187cf24a06b19c9371114559dc33bd2a2a93916ed8acca9d  dists/resolute-atlasos-testing/Release.gpg
+7bac921251efa9fdb112c5394dc26cb342ee733c494cd150a1b5b6ace7cb66e9  dists/resolute-atlasos-testing/main/binary-amd64/Packages
+8c138f8a366fdc1f345a84aedb8ca3061324fda0835d588732e7f2675611a418  dists/resolute-atlasos-testing/main/binary-amd64/Packages.gz
+25f351acf6e75f5d294a80c70d68738f7d77e2c9e70c21b2ad7ae370030855e3  pool/main/atlasos-materials/atlasos-materials_0.6.5+atlasos.50_all.deb
+3e8dd3520d213e591cd2da809d87ef23dde77f5f3eb5e042ddfa63a4a3a87847  pool/main/atlasos-shell/atlasos-shell_0.6.5+atlasos.50_all.deb
+4f05154b389f171fa16d1920cfd1825a941e496e2f50ac6466c689b6401b1ba0  pool/main/atlasos-updater/atlasos-updater_0.6.5+atlasos.50_all.deb

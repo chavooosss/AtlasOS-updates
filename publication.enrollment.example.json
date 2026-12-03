@@ -1,0 +1,33 @@
+{
+  "schema": 2,
+  "keyrings": {
+    "testing": {"path": "keys/atlasos-testing.gpg", "sha256": "<archive key SHA-256>"}
+  },
+  "releases": [
+    {"channel": "testing", "archive": "signed/testing-1", "release_sha256": "<series 1 Release SHA-256>"},
+    {"channel": "testing", "archive": "signed/testing-2", "release_sha256": "<series 2 Release SHA-256>"},
+    {"channel": "testing", "archive": "signed/testing-3", "release_sha256": "<series 3 Release SHA-256>",
+     "archive_manifest_sha256": "<series 3 SHA256SUMS digest>"}
+  ],
+  "enrollment": {
+    "keyrings": {
+      "device": {"path": "keys/atlasos-testing-device.gpg", "sha256": "<device key SHA-256>"},
+      "policy": {"path": "keys/atlasos-testing-policy.gpg", "sha256": "<policy key SHA-256>"}
+    },
+    "serial": 3,
+    "release_sha256": "<series 3 Release SHA-256>",
+    "installed": {"atlasos-materials": "0.6.5+atlasos.49", "atlasos-shell": "0.6.5+atlasos.49",
+                  "atlasos-updater": "0.6.5+atlasos.49"},
+    "catalog": {"path": "signed/enrollment/testing/current.json", "sha256": "<catalog digest>",
+                "signature_sha256": "<catalog signature digest>", "sequence": 1},
+    "policy": {"path": "signed/enrollment/testing/policies/<policy digest>.json", "sha256": "<policy digest>",
+               "signature_sha256": "<policy signature digest>", "sequence": 1},
+    "devices": {
+      "<device identity>": {
+        "path": "signed/enrollment/testing/devices/<device identity>.json", "sha256": "<grant digest>",
+        "signature_sha256": "<grant signature digest>", "sequence": 1, "status": "active",
+        "scope": "lenovo-pilot", "minimum_serial": 3
+      }
+    }
+  }
+}

@@ -18,20 +18,28 @@ jobs:
   verify:
     if: github.ref == 'refs/heads/main' && github.repository == 'chavooosss/AtlasOS-updates'
     runs-on: ubuntu-latest
+    outputs:
+      valid_until: ${{ steps.verify.outputs.valid_until }}
     permissions:
       contents: read
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
         with:
           persist-credentials: false
-      - name: Verify and assemble signed releases
+      - name: Verify archive, device authorization, and release policy
+        id: verify
         env:
           APPROVED_SHA256: ${{ inputs.publication_sha256 }}
         run: |
+          set -euo pipefail
           [[ "$APPROVED_SHA256" =~ ^[0-9a-f]{64}$ ]]
           printf '%s  publication.json\n' "$APPROVED_SHA256" | sha256sum --check --strict
-          python3 -B tools/pages.py assemble publication.json _site
+          python3 -B -m unittest discover -s tests -v
+          python3 -B tools/pages.py assemble publication.json _site --deployed-baseline
           test -f _site/.nojekyll
+          deadline="$(python3 -B tools/pages.py deadline _site)"
+          [[ "$deadline" =~ ^[1-9][0-9]{9}$ ]]
+          printf 'valid_until=%s\n' "$deadline" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: _site
@@ -47,5 +55,12 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
+      - name: Reject an artifact that expired while waiting for deployment
+        env:
+          VALID_UNTIL: ${{ needs.verify.outputs.valid_until }}
+        run: |
+          set -euo pipefail
+          [[ "$VALID_UNTIL" =~ ^[1-9][0-9]{9}$ ]]
+          (( $(date +%s) < VALID_UNTIL ))
       - id: deployment
         uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

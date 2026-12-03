@@ -1,4 +1,5 @@
 {
+  "schema": 2,
   "keyrings": {
     "testing": {
       "path": "keys/atlasos-testing.gpg",
@@ -15,6 +16,54 @@
       "channel": "testing",
       "archive": "signed/testing-2",
       "release_sha256": "3e2dfe82727617de9d06d9e688033c301d2a36834aa0dabd5f640a8641b3a79f"
+    },
+    {
+      "channel": "testing",
+      "archive": "signed/testing-3",
+      "release_sha256": "93c2f260237ccbc7f9ca38ea1aec61a6ebd420ddae12b901fc917a41ff73b34b",
+      "archive_manifest_sha256": "6d64017fc1d795728f08e2fc317f4f807c2ca37ab4e9349f23139a092174a098"
     }
-  ]
+  ],
+  "enrollment": {
+    "keyrings": {
+      "device": {
+        "path": "keys/atlasos-testing-device.gpg",
+        "sha256": "996d910d44ea1ee08b258e232b0e15705eed1dcf8a04135ae314c2e891d78037"
+      },
+      "policy": {
+        "path": "keys/atlasos-testing-policy.gpg",
+        "sha256": "ed45889bcf385db6993830d46e0f119d32c2f3fe52fe892d080c41858e4ab32d"
+      }
+    },
+    "serial": 3,
+    "release_sha256": "93c2f260237ccbc7f9ca38ea1aec61a6ebd420ddae12b901fc917a41ff73b34b",
+    "installed": {
+      "atlasos-materials": "0.6.5+atlasos.49",
+      "atlasos-shell": "0.6.5+atlasos.49",
+      "atlasos-updater": "0.6.5+atlasos.49"
+    },
+    "catalog": {
+      "path": "signed/enrollment/testing/current.json",
+      "sha256": "5f549d675a31864becc7c2c2a486aacef9094f8289e5a748c802f24d0808c59b",
+      "signature_sha256": "08405feb68c23bb51ae0d1b8358aa035bb82c07f58b2dc3ea320b63f13e308e1",
+      "sequence": 1
+    },
+    "policy": {
+      "path": "signed/enrollment/testing/policies/e36ebd1941a1b390b79fc05cf903aee46be0796733d586db3fc444287bee3151.json",
+      "sha256": "e36ebd1941a1b390b79fc05cf903aee46be0796733d586db3fc444287bee3151",
+      "signature_sha256": "60b8c19ebcab1afad3c6340c8803e88934b9d45073862e7280edb6e61c1af7e6",
+      "sequence": 1
+    },
+    "devices": {
+      "693a31e30d58720b7537a8aab54ed4af54e6b9d09afdc320d38d3d6483f813d8": {
+        "path": "signed/enrollment/testing/devices/693a31e30d58720b7537a8aab54ed4af54e6b9d09afdc320d38d3d6483f813d8.json",
+        "sha256": "2f2f3c50f57a52b8bcf9d47b8b1f8674dc418a2e00b876ae47cd30e4ef4d4f6c",
+        "signature_sha256": "d77210f30b6205c04401fded026ae21d11f591c55bba6e97c85b45dba30258c6",
+        "sequence": 1,
+        "status": "active",
+        "scope": "lenovo-pilot",
+        "minimum_serial": 3
+      }
+    }
+  }
 }

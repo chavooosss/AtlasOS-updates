@@ -128,3 +128,34 @@ için hâlâ kullanılan geçerli nesilleri birlikte taşır.
   dağıtımı gerekir. Yeniden ISO üretmeden yönetilen uygulama mümkündür.
   Açıktan kendini kaydeden ya da yönetilen profil dağıtımı mevcut
   motorun parçası değildir. Uygulama kapısı genişletilmedi.
+
+## Testing seri 3 ve sonrası
+
+[Manifest örneği](publication.enrollment.example.json), şema 2'nin alanlarını
+gösterir. Önceki yayındaki arşiv girdilerini koru. Yeni her arşiv için Release
+ve bütün imzalı arşiv dosyalarını bağlayan SHA256SUMS özetini ekle. Katalog,
+politika ve her cihaz belgesi üç ayrı açık anahtar yetkisine göre işlenir. Her
+JSON ve ayrı imzanın SHA-256 değeri, yetkili operatörün onayladığı
+publication.json dosyasına girer. Doğrulayıcı yeni Testing başı için katalogdan
+Release ve paket satırlarına uzanan bağı denetler. Kurulu paket bakım dosyalarının
+özetleri imzalama kabulünde onaylanır ve istemcide gerçek kurulu dosyalara
+karşı doğrulanır.
+
+Actions, önceki başarılı github-pages dağıtımının commit'inden geçmişi ve
+dosya özetlerini okur. Daha küçük veya aynı sırayla farklı belge, arşiv geçmişi
+kaybı ve cihaz yetki sırasının gerilemesi reddedilir. Bir cihaz çıkarılacaksa
+belgesini atlamak yerine cihaz yetkilendirme anahtarıyla daha yüksek sırada bir
+iptal belgesi hazırlanır. Bir önceki imzalı belgeyi aynen kullanmak, geçerlilik
+süresi içindeyse aynı sıra için desteklenir.
+
+Üretim öncesi prova:
+
+    python3 -B -m unittest discover -s tests -v
+    python3 -B tools/pages.py assemble publication.json verified-site --deployed-baseline
+    python3 -B tools/pages.py deadline verified-site
+
+Verify işi yalnız doğrulanan artefaktı yükler. Deploy, onay beklerken artefaktın
+en erken imzalı geçerlilik süresi dolduysa durur. İmzalı cihaz kimliği kamusal
+dosya adına da girer. Kimlik takma adlı ve kalıcıdır, aynı tanımlayıcının
+yayınlar arasında ilişkilendirilmesine olanak verir. Cihaz belgelerinde okul,
+kişi, kimlik bilgisi ve özel veri kullanılmaz.
