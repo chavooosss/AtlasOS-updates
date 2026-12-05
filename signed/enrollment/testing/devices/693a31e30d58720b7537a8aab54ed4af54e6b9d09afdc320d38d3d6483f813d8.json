@@ -1,11 +1,11 @@
 {
   "channel": "testing",
   "device": "693a31e30d58720b7537a8aab54ed4af54e6b9d09afdc320d38d3d6483f813d8",
-  "expires": 1796409362,
-  "issued": 1796322962,
-  "minimum_serial": 5,
+  "expires": 1796558513,
+  "issued": 1796472113,
+  "minimum_serial": 6,
   "schema": 1,
   "scope": "lenovo-pilot",
-  "sequence": 3,
+  "sequence": 4,
   "status": "active"
 }

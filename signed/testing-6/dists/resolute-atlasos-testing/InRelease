@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: AtlasOS
+Label: AtlasOS Testing
+Suite: resolute-atlasos-testing
+Codename: resolute-atlasos-testing
+Architectures: amd64
+Components: main
+Description: AtlasOS 0.6.5 testing
+X-AtlasOS-Release-Format: detached-v1
+Version: 0.6.5
+NotAutomatic: yes
+ButAutomaticUpgrades: yes
+Date: Sat, 05 Dec 2026 11:58:04 GMT
+Valid-Until: Sat, 12 Dec 2026 11:58:04 GMT
+X-AtlasOS-Release-Serial: 6
+X-AtlasOS-Package-Profile: applications-v2
+X-AtlasOS-Notes: Ubuntu veri paketleri için ders güvenliği, ayrı makbuz geçmişi, indirme konumu ve medya denetimleri.
+X-AtlasOS-Notes-TR: Ubuntu veri paketleri için ders güvenliği, ayrı makbuz geçmişi, indirme konumu ve medya denetimleri.
+SHA256:
+ a487c2ff551b6ba8e9e5ba920841ff41881eba25c80818576f73116c9f8e17dd 2772 main/binary-amd64/Packages
+ 436dfd1558b5ea2f3c48bbd388a6873d43e47555d8e133efb8520bbb01013abc 1117 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQS2jtzXNhyHC9ZJejx+vZ6g3HczigUCaxP8TAAKCRB+vZ6g3Hcz
+igFbAQDNWIpRQMS7OE2Of/e2d5SzKvu27jfi8zb9Wiq0rKlIJQEA4Hfa4B5sMOyi
+BC15RQ3lRGMLytj3FeAL4hsJy03LKQw=
+=e/QV
+-----END PGP SIGNATURE-----

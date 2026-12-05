@@ -1,10 +1,10 @@
 {
   "channel": "testing",
-  "expires": 1796409172,
-  "issued": 1796322772,
-  "policy_sha256": "ab88e829d6d11e2f0d8348588f966e2be50ee859d77dcb9984be46971eb07bb7",
-  "release_sha256": "ee56de1cd4558ad3186feb37832d6a2a953249ac1bf9d321631b06b4c09ac75e",
+  "expires": 1796558334,
+  "issued": 1796471934,
+  "policy_sha256": "3e392d5bbea4dd4612f86f733c1797967c5c57273135b249153ba2d8be12203c",
+  "release_sha256": "a97c8c0a06ea1c99f690681b49e37d9be2c09cabd326b6234544bd3469b6c8f9",
   "schema": 1,
-  "sequence": 3,
-  "serial": 5
+  "sequence": 4,
+  "serial": 6
 }

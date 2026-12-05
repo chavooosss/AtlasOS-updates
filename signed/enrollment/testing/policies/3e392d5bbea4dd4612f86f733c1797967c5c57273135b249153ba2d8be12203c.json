@@ -1,0 +1,39 @@
+{
+  "channel": "testing",
+  "expires": 1796558334,
+  "installed_controls": {
+    "atlasos-shell.conffiles": "03da34779c6e335fcd382a28cab5b65d5c4fef9ce7fedcb6f4ac0d2752ab8d0d",
+    "atlasos-updater.postinst": "fa73d38f9afdc9384958d2c1db5d8d452137f8cd2c2d38c93ea14828c93802b8",
+    "atlasos-updater.postrm": "8e3ef49df1dc3c4f2d4f230a4e733ef73a9f475e4116d0baa85f4f67388501dc",
+    "atlasos-updater.prerm": "0d555673f353fedc707efedf1b63e6b018a829ebfcd7cac4234030f11fa478ce"
+  },
+  "issued": 1796471934,
+  "packages": {
+    "atlasos-materials": {
+      "architecture": "all",
+      "installed": "0.6.5+atlasos.54",
+      "sha256": "9c55064f5835c01927202125e8adda39436b6d8749f76c8c4f1b85d11a443c01",
+      "size": 16198,
+      "target": "0.6.5+atlasos.57"
+    },
+    "atlasos-shell": {
+      "architecture": "all",
+      "installed": "0.6.5+atlasos.54",
+      "sha256": "32f608af130a1ea654726c8fdf54e9f4fd635939af3ac16460cd5e9dfbe97e12",
+      "size": 14440534,
+      "target": "0.6.5+atlasos.57"
+    },
+    "atlasos-updater": {
+      "architecture": "all",
+      "installed": "0.6.5+atlasos.54",
+      "sha256": "1e7be738fbeecca64c14dd6fe5eadf7549ff18797bb9c072a532e5367afc365b",
+      "size": 50058,
+      "target": "0.6.5+atlasos.57"
+    }
+  },
+  "release_sha256": "a97c8c0a06ea1c99f690681b49e37d9be2c09cabd326b6234544bd3469b6c8f9",
+  "schema": 1,
+  "scope": "lenovo-pilot",
+  "sequence": 4,
+  "serial": 6
+}
